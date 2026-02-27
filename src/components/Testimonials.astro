@@ -1,0 +1,187 @@
+---
+
+---
+
+<section id="comunidad" class="testimonials section-padding">
+  <div class="container">
+    <div class="section-header center animate-fade-in-up delay-100">
+      <h2 class="section-title">
+        Nuestra <span class="text-gradient-alt">Comunidad</span>
+      </h2>
+      <p class="section-subtitle">
+        Escucha a los estudiantes que ya han vivido la magia de México con
+        nosotros.
+      </p>
+    </div>
+
+    <div class="testimonials-grid">
+      <!-- Testimonial 1 -->
+      <div
+        class="testimonial-card glass hover-scale animate-fade-in-up delay-200"
+      >
+        <div class="quote-icon">"</div>
+        <p class="testimonial-text">
+          Vine a México por un semestre y terminé quedándome un año. Las
+          experiencias, los viajes a los pueblos mágicos y sobre todo la calidez
+          de la gente me cambiaron la vida.
+        </p>
+        <div class="testimonial-author">
+          <div
+            class="author-avatar"
+            style="background-color: var(--color-agave);"
+          >
+            A
+          </div>
+          <div class="author-info">
+            <h4>Anna Müller</h4>
+            <span>Estudiante de Alemania</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div
+        class="testimonial-card glass hover-scale animate-fade-in-up delay-300"
+      >
+        <div class="quote-icon">"</div>
+        <p class="testimonial-text">
+          No hay nada como probar unos verdaderos tacos al pastor después de
+          explorar Teotihuacán. Esta comunidad hace que te sientas en familia
+          desde el primer día.
+        </p>
+        <div class="testimonial-author">
+          <div
+            class="author-avatar"
+            style="background-color: var(--color-cempasuchil);"
+          >
+            J
+          </div>
+          <div class="author-info">
+            <h4>Jack Smith</h4>
+            <span>Estudiante de EE.UU.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div
+        class="testimonial-card glass hover-scale animate-fade-in-up delay-400"
+      >
+        <div class="quote-icon">"</div>
+        <p class="testimonial-text">
+          Los viajes a los cenotes y las playas de Oaxaca fueron increíbles.
+          Recomiendo totalmente venir de intercambio a México. La cultura es
+          riquísima.
+        </p>
+        <div class="testimonial-author">
+          <div
+            class="author-avatar"
+            style="background-color: var(--color-rosa-mexicano);"
+          >
+            L
+          </div>
+          <div class="author-info">
+            <h4>Lucas Silva</h4>
+            <span>Estudiante de Brasil</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .testimonials {
+    background: linear-gradient(to bottom, var(--bg-surface), var(--bg-base));
+  }
+
+  .section-padding {
+    padding: var(--spacing-2xl) 0;
+  }
+
+  .section-header {
+    max-width: 700px;
+    margin-bottom: var(--spacing-xl);
+  }
+
+  .section-header.center {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
+  .section-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 1rem;
+  }
+
+  .section-subtitle {
+    font-size: 1.125rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+  }
+
+  .testimonial-card {
+    padding: 2.5rem 2rem;
+    border-radius: 24px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+  }
+
+  .quote-icon {
+    font-size: 4rem;
+    font-family: var(--font-heading);
+    color: var(--color-cempasuchil);
+    line-height: 1;
+    opacity: 0.5;
+    position: absolute;
+    top: 1.5rem;
+    right: 2rem;
+  }
+
+  .testimonial-text {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 2rem;
+    position: relative;
+    z-index: 1;
+  }
+
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .author-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.25rem;
+    color: white;
+  }
+
+  .author-info h4 {
+    font-size: 1.1rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .author-info span {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+  }
+</style>

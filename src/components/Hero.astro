@@ -1,0 +1,204 @@
+---
+
+---
+
+<section class="hero view-height">
+  <div class="hero-bg">
+    <img
+      src="/images/hero.png"
+      alt="Estudiantes en un Pueblo Mágico de México"
+    />
+    <div class="overlay"></div>
+  </div>
+
+  <div class="container hero-content animate-fade-in-up">
+    <div class="badge delay-100">
+      <span class="dot"></span> Tu aventura comienza aquí
+    </div>
+    <h1 class="hero-title delay-200">
+      Vive el <span class="text-gradient">Verdadero México</span>
+      <br />
+      Más Allá de las Postales
+    </h1>
+    <p class="hero-subtitle delay-300">
+      Únete a la comunidad de estudiantes de intercambio y extranjeros. Descubre
+      paisajes increíbles, cultura vibrante, y crea recuerdos que durarán toda
+      la vida.
+    </p>
+    <div class="hero-actions delay-300">
+      <a href="#experiencias" class="btn btn-primary">Descubrir Experiencias</a>
+      <a href="#video" class="btn btn-secondary glass">
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path d="M8 5v14l11-7z" fill="currentColor"></path>
+        </svg>
+        Ver Video
+      </a>
+    </div>
+  </div>
+
+  <div class="scroll-indicator animate-fade-in-up delay-300">
+    <span>Descubre más</span>
+    <div class="mouse"></div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 80px; /* Offset for header */
+    overflow: hidden;
+  }
+
+  .hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+  }
+
+  .hero-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      to bottom,
+      rgba(10, 10, 10, 0.4) 0%,
+      rgba(10, 10, 10, 0.8) 50%,
+      rgba(10, 10, 10, 1) 100%
+    );
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 10;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0.5rem 1rem;
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+    color: var(--text-secondary);
+  }
+
+  .dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--color-cempasuchil);
+    border-radius: 50%;
+    box-shadow: 0 0 10px var(--color-cempasuchil);
+  }
+
+  .hero-title {
+    font-size: clamp(3rem, 6vw, 5.5rem);
+    margin-bottom: 1.5rem;
+    text-wrap: balance;
+  }
+
+  .hero-subtitle {
+    font-size: clamp(1.125rem, 2vw, 1.25rem);
+    color: var(--text-secondary);
+    margin-bottom: 2.5rem;
+    max-width: 600px;
+    text-wrap: balance;
+    line-height: 1.6;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .scroll-indicator {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  .mouse {
+    width: 24px;
+    height: 36px;
+    border: 2px solid var(--text-secondary);
+    border-radius: 12px;
+    position: relative;
+  }
+
+  .mouse::before {
+    content: "";
+    position: absolute;
+    top: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 4px;
+    border-radius: 2px;
+    background-color: var(--color-cempasuchil);
+    animation: scroll 2s infinite;
+  }
+
+  @keyframes scroll {
+    0% {
+      transform: translate(-50%, 0);
+      opacity: 1;
+    }
+    100% {
+      transform: translate(-50%, 15px);
+      opacity: 0;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .hero-actions {
+      flex-direction: column;
+      width: 100%;
+    }
+
+    .hero-actions .btn {
+      width: 100%;
+    }
+  }
+</style>
